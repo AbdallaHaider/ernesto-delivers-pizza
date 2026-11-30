@@ -15,3 +15,4 @@
   - [x] Rework building sprites on UBCA and Liquid City to have the open open windows on lower floors, since it is sometimes hard to see due to the resolution
   - [ ] Add sounds and some music
   - [ ] More cutscenes/levels
+  - [ ] tutorial screens
