@@ -6,7 +6,7 @@ public partial class DeliveryManager : Node
     public static DeliveryManager Instance { get; private set; }
     
     public int ActiveDeliveries { get; private set; } = 0;
-	public int CurrentLevel { get; private set; } = 0;
+	public int CurrentLevel { get; private set; } = 3;
 	private int cutsceneNumber = 2;
 
     public override void _Ready()
